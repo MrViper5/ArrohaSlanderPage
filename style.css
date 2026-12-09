@@ -22,6 +22,7 @@ section {
     height: 100px;
 }
 .bullying {
+    position: absolute;
     center: 50%;
     width: 200px;
     width: 200px;
