@@ -10,3 +10,8 @@
 section {
     font-family: "Creepster", system-ui;
 }
+.picture {
+     float: right;
+    width: 100px;
+    height: 100px;
+}
