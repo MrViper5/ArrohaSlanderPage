@@ -17,6 +17,7 @@ section {
   margin: 10px;
 }
 .timimage {
+    top: 40%;
     width: 100px;
     height: 100px;
 }
