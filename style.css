@@ -29,6 +29,9 @@ section {
 }
 .death {
     float: none;
-   display: block;
     width: 200px;
     height: 200px;
+.image-box img{
+       display: block;
+       float: none;
+}
