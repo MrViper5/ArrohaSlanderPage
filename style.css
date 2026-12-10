@@ -32,6 +32,7 @@ section {
     width: 200px;
     height: 200px;
 .image-box img{
+       center: left;
        display: block;
        float: none;
 }
