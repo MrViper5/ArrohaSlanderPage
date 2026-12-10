@@ -49,3 +49,6 @@ section {
   position: static;        
   display: block;
 }
+p {
+    font-family: "Creepster", system-ui;
+}
