@@ -36,3 +36,16 @@ section {
        display: block;
        float: none;
 }
+.left-column-stack {
+  display: flex;
+  flex-direction: column;  
+  align-items: flex-start; 
+  gap: 15px;              
+  max-width: 400px;         
+}
+
+.left-column-stack img {
+  float: none;             
+  position: static;        
+  display: block;
+}
