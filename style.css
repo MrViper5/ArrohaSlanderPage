@@ -28,6 +28,7 @@ section {
     width: 200px;
 }
 .death {
-    center: 70%;
+    float: none;
+   display: block;
     width: 200px;
     height: 200px;
